@@ -38,7 +38,7 @@ if ($errorMsg) {
 <table class="list">
 	<tr class="listHead">
 		<td><?php echo $spText['common']['Id']?></td>
-		<td><?php echo $spText['label']['Name']?></td>
+		<td><?php echo $spText['label']['Name'] ?? 'Name'?></td>
 		<td><?php echo $spText['common']['Status']?></td>
 		<td style="width: 15%"><?php echo $spText['common']['Action']?></td>
 	</tr>
